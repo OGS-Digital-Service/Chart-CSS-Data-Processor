@@ -1,12 +1,46 @@
 {% set chartData = params.dataSource %} 
 <style>
-    table.charts-css.bar {
-  --labels-size:120px;
+    {% include '../../css/charts.min.css' %}
+</style>
+<style>
+    #bar-chart {
+  --labels-size:200px;
+  min-width: 700px;
 }
+#bar-chart td {
+    --color: #154973;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    border: 1px solid #EFF6FB;
+    padding: 15px;
+}
+
+
+
+#bar-chart th {
+    width: 1%;
+    white-space: nowrap;
+}
+
+.chart-scroll {
+    overflow-x: auto;
+    border: 2px solid #154973;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 1160px;
+    margin: 0 auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
     </style>
+
+<div class="chart-scroll">
 <table class="charts-css bar show-labels show-heading" id="bar-chart">
     <caption>{{params.title}}</caption>
 
+{% if params.tableType == "regulatory reform" %}
     <thead>
         <tr>
             {% for header in chartData %}
@@ -23,4 +57,24 @@
         </tr>
         {% endfor %}
     </tbody>
+{% else %}
+<tbody>
+        {% for row in chartData %}
+        <tr>
+            <th scope="row">{{ row.display_name }}</th>
+            <td
+                style="--size: {{ row.relative_value }}"
+                data-label="{{ row.display_name }}"
+            >
+                {{ row.graphValue }}
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+
+{% endif %}
+
+
+
 </table>
+</div>

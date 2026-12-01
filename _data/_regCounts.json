@@ -1,0 +1,108 @@
+[
+  {
+    "fees_fines": {
+      "display_name": "Fees and Fines",
+      "value": 165
+    },
+    "certified_mail": {
+      "display_name": "Certified Mail",
+      "value": 71
+    },
+    "multiple_copies": {
+      "display_name": "Multiple Copies",
+      "value": 78
+    },
+    "notarization": {
+      "display_name": "Notarization",
+      "value": 39
+    },
+    "check_payment": {
+      "display_name": "Check Payment",
+      "value": 34
+    },
+    "modernizing_updating": {
+      "display_name": "Modernizing or Updating",
+      "value": 26
+    },
+    "physical_inspection": {
+      "display_name": "Physical Inspection",
+      "value": 22
+    },
+    "obs_comm": {
+      "display_name": "Obs. Comm",
+      "value": 20
+    },
+    "mail_only": {
+      "display_name": "Mail Only",
+      "value": 13
+    },
+    "landline": {
+      "display_name": "Landline",
+      "value": 13
+    },
+    "in_person_hearing": {
+      "display_name": "In-Person Hearing",
+      "value": 9
+    },
+    "storage_location": {
+      "display_name": "Storage Location",
+      "value": 8
+    },
+    "wet_sig": {
+      "display_name": "Wet Signature",
+      "value": 7
+    },
+    "physical_log": {
+      "display_name": "Physical Log",
+      "value": 5
+    },
+    "streamlining_requirements": {
+      "display_name": "Streamlining Requirements",
+      "value": 5
+    },
+    "embossed_seal": {
+      "display_name": "Embossed Seal",
+      "value": 4
+    },
+    "in_person_submission": {
+      "display_name": "In-Person Submission",
+      "value": 4
+    },
+    "bulletin": {
+      "display_name": "Bulletin",
+      "value": 3
+    },
+    "letterhead": {
+      "display_name": "Letterhead",
+      "value": 3
+    },
+    "physical_posting": {
+      "display_name": "Physical Posting",
+      "value": 2
+    },
+    "photo_specs": {
+      "display_name": "Photo Specs",
+      "value": 2
+    },
+    "waiting_period": {
+      "display_name": "Waiting Period",
+      "value": 1
+    },
+    "paper_specs": {
+      "display_name": "Paper Specs",
+      "value": 1
+    },
+    "obs_software": {
+      "display_name": "Obs. Software",
+      "value": 1
+    },
+    "fax_required": {
+      "display_name": "Fax Required",
+      "value": 1
+    },
+    "original_doc": {
+      "display_name": "Original Doc",
+      "value": 1
+    }
+  }
+]
