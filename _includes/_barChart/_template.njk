@@ -1,7 +1,57 @@
 {% set chartData = params.dataSource %} 
-<table class="charts-css column show-labels show-heading" id="column-chart">
+<style>
+    {% include '../../css/charts.min.css' %}
+</style>
+<style>
+    #bar-chart {
+  --labels-size:200px;
+  min-width: 700px;
+}
+
+#bar-chart tr:first-of-type td {
+    --color: #FACE00;
+    color: #000;
+}
+
+
+#bar-chart td {
+    --color: #154973;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    border: 1px solid #EFF6FB;
+    padding: 15px;
+}
+
+
+#bar-chart th {
+    width: 1%;
+    white-space: nowrap;
+}
+
+.chart-scroll {
+    overflow-x: auto;
+    border: 2px solid #154973;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 900px;
+    margin: 0 auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.bar-chart-disclaimer {
+    max-width: 900px;
+    margin:0 auto;
+}
+
+    </style>
+
+<div class="chart-scroll">
+<table class="charts-css bar show-labels show-heading" id="bar-chart">
     <caption>{{params.title}}</caption>
 
+{% if params.tableType == "regulatory reform" %}
     <thead>
         <tr>
             {% for header in chartData %}
@@ -12,9 +62,32 @@
     <tbody>
         {% for row in chartData %}
         <tr>
-            <th scope="row">{{row.rowHeader}}</th>
-            <td style="--size: {{row.relative_value}}">{{row.graphValue}} </td>
+            <th scope="row">{{row.acronym}}</th>
+            <td style="--size: {{row.relative_value}}">
+                {{row.graphValue}} <span class="tooltip">{{row.agency}}</span></td>
         </tr>
         {% endfor %}
     </tbody>
+{% else %}
+<tbody>
+        {% for row in chartData %}
+        <tr>
+            <th scope="row">{{ row.display_name }}</th>
+            <td
+                style="--size: {{ row.relative_value }}"
+                data-label="{{ row.display_name }}"
+            >
+                {{ row.graphValue }}
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+
+{% endif %}
+
+
+
 </table>
+
+</div>
+<p class="bar-chart-disclaimer"> <em>Note: values not included in the chart are Embossed Seal (4), In-Person Submission (3), Bulletin (3), Letterhead (3), Physical Posting (2), Photo Specs (2), Paper Specs (1), Waiting Period (1), Obsolete Software (1), Fax (1), Original Doc (1)</em></p>

@@ -1,0 +1,77 @@
+[
+    {
+        "display_name": "Fees and Fines",
+        "graphValue": 145.0,
+        "relative_value": 0.8
+    },
+    {
+        "display_name": "Multiple Copies",
+        "graphValue": 78.0,
+        "relative_value": 0.4727
+    },
+    {
+        "display_name": "Certified Mail",
+        "graphValue": 71.0,
+        "relative_value": 0.4303
+    },
+    {
+        "display_name": "Notarization",
+        "graphValue": 39.0,
+        "relative_value": 0.2664
+    },
+    {
+        "display_name": "Check Payment",
+        "graphValue": 34.0,
+        "relative_value": 0.2361
+    },
+    {
+        "display_name": "Modernizing or Updating",
+        "graphValue": 25.0,
+        "relative_value": 0.1876
+    },
+    {
+        "display_name": "Physical Inspection",
+        "graphValue": 22.0,
+        "relative_value": 0.1633
+    },
+    {
+        "display_name": "Obs. Comm",
+        "graphValue": 20.0,
+        "relative_value": 0.1412
+    },
+    {
+        "display_name": "Mail Only",
+        "graphValue": 13.0,
+        "relative_value": 0.0988
+    },
+    {
+        "display_name": "Landline",
+        "graphValue": 13.0,
+        "relative_value": 0.0988
+    },
+    {
+        "display_name": "In-Person Hearing",
+        "graphValue": 9.0,
+        "relative_value": 0.0745
+    },
+    {
+        "display_name": "Storage Location",
+        "graphValue": 8.0,
+        "relative_value": 0.0685
+    },
+    {
+        "display_name": "Wet Signature",
+        "graphValue": 7.0,
+        "relative_value": 0.0524
+    },
+    {
+        "display_name": "Physical Log",
+        "graphValue": 5.0,
+        "relative_value": 0.0403
+    },
+    {
+        "display_name": "Streamlining Requirements",
+        "graphValue": 5.0,
+        "relative_value": 0.0403
+    }
+]
